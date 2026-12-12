@@ -1,4 +1,4 @@
-import { Download } from "lucide-react";
+import { Download, Monitor } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
 import { heroRotatingWords } from "@/data/nav";
@@ -30,6 +30,9 @@ export function Hero() {
             icon={Download}
           >
             Download the app
+          </Button>
+          <Button href="/#download" icon={Monitor} variant="outline" className="!text-ink !border-ink/20 hover:!bg-ink/[0.04]">
+            Windows app
           </Button>
         </div>
       </div>

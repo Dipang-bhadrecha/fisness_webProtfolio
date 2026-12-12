@@ -67,10 +67,10 @@ export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const onFishToken = usePathname()?.startsWith("/fishtoken") ?? false;
 
-  // On FishToken pages, "Download" means FishToken; everywhere else, the Fisness App.
+  // On FishToken pages, "Download" means FishToken; everywhere else, the Fisness downloads (phone + Windows).
   const download = onFishToken
     ? { href: "/fishtoken#download", external: false, label: "Download FishToken" }
-    : { href: "https://play.google.com/store/apps/details?id=com.fisness.app", external: true, label: "Download the app" };
+    : { href: "/#download", external: false, label: "Download the app" };
   const externalProps = download.external
     ? { target: "_blank", rel: "noopener noreferrer" }
     : {};
