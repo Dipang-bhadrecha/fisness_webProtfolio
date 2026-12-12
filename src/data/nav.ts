@@ -23,6 +23,7 @@ export const footerLinks = {
       label: "Download Fisness App",
       href: "https://play.google.com/store/apps/details?id=com.fisness.app",
     },
+    { label: "Fisness for Windows", href: "/#download" },
   ],
   company: [
     { label: "About", href: "#" },
